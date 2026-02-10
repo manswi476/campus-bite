@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.campusbiteadmin">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/canteenlogo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/canteenlogo"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name="com.example.campusbiteadmin.DetailPage"></activity>
+        <activity android:name="com.example.campusbiteadmin.UploadFood" />
+        <activity android:name="com.example.campusbiteadmin.SouthList" />
+        <activity android:name="com.example.campusbiteadmin.SnacksList" />
+        <activity android:name="com.example.campusbiteadmin.IcecreamList" />
+        <activity android:name="com.example.campusbiteadmin.CakeList" />
+        <activity android:name="com.example.campusbiteadmin.ResetPassword"
+            android:parentActivityName="com.example.campusbiteadmin.Login"
+            />
+        <activity android:name="com.example.campusbiteadmin.Register" />
+        <activity android:name="com.example.campusbiteadmin.MainActivity" />
+        <activity android:name="com.example.campusbiteadmin.About_Us"
+            android:parentActivityName="com.example.campusbiteadmin.MainActivity"
+            />
+        <activity android:name="com.example.campusbiteadmin.Rating_App"
+            android:parentActivityName="com.example.campusbiteadmin.MainActivity"
+            />
+        <activity android:name="com.example.campusbiteadmin.About_App"
+            android:parentActivityName="com.example.campusbiteadmin.MainActivity"
+            />
+        <activity android:name="com.example.campusbiteadmin.TermsConditions"
+            android:parentActivityName="com.example.campusbiteadmin.MainActivity"
+            />
+        <activity android:name="com.example.campusbiteadmin.Login">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
